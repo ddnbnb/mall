@@ -1,0 +1,17 @@
+示例：E6-20244350127  模块：mall-portal  测试：SDCE603Test
+改前 baseline-dcaa93b3：fail（预期 fail）  [ERROR] Tests run: 16, Failures: 13, Errors: 0, Skipped: 0
+[ERROR]   SDCE603Test.addNormalizesBlankToEmpty:108 expected: <> but was: <   >
+[ERROR]   SDCE603Test.addStripsIdeographicSpace:101 expected: <001234> but was: <　001234　>
+[ERROR]   SDCE603Test.addStripsSurroundingWhitespace:94 expected: <001234> but was: < 001234 >
+[ERROR]   SDCE603Test.invalidAddRejectsBeforeInsert:115 Expected com.macro.mall.common.exception.ApiException to be thrown, but nothing was thrown.
+[ERROR]   SDCE603Test.invalidAddRejectsBeforeInsert:115 Expected com.macro.mall.common.exception.ApiException to be thrown, but nothing was thrown.
+[ERROR]   SDCE603Test.invalidAddRejectsBeforeInsert:115 Expected com.macro.mall.common.exception.ApiException to be thrown, but nothing was thrown.
+[ERROR]   SDCE603Test.invalidAddRejectsBeforeInsert:115 Expected com.macro.mall.common.exception.ApiException to be thrown, but nothing was thrown.
+[ERROR]   SDCE603Test.invalidUpdateRejectsBeforeAnyWrite:156 Expected com.macro.mall.common.exception.ApiException to be thrown, but nothing was thrown.
+[ERROR]   SDCE603Test.invalidUpdateRejectsBeforeAnyWrite:156 Expected com.macro.mall.common.exception.ApiException to be thrown, but nothing was thrown.
+[ERROR]   SDCE603Test.invalidUpdateRejectsBeforeAnyWrite:156 Expected com.macro.mall.common.exception.ApiException to be thrown, but nothing was thrown.
+[ERROR]   SDCE603Test.invalidUpdateRejectsBeforeAnyWrite:156 Expected com.macro.mall.common.exception.ApiException to be thrown, but nothing was thrown.
+[ERROR]   SDCE603Test.updateNormalizesBlankToEmpty:148 expected: <> but was: < 	 >
+[ERROR]   SDCE603Test.updateStripsSurroundingWhitespace:139 expected: <001234> but was: < 001234 >
+改后 c07f69d3：pass（预期 pass）  [INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0
+结论：符合
