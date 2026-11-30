@@ -6,6 +6,7 @@ import com.macro.mall.model.UmsMember;
 import com.macro.mall.portal.MallPortalApplication;
 import com.macro.mall.portal.domain.MemberDetails;
 import com.macro.mall.portal.llm.CursorCliLlmClient;
+import com.macro.mall.portal.llm.LangChain4jLlmClient;
 import com.macro.mall.portal.llm.LlmClient;
 import org.springframework.beans.factory.config.YamlPropertiesFactoryBean;
 import org.springframework.boot.SpringApplication;
@@ -77,8 +78,24 @@ final class EvaluationSupport {
         return model == null || model.isBlank() ? "grok-4.7-high-fast" : model;
     }
 
+    static LlmClient selectRawClient(Map<String, String> env) {
+        String provider = env == null ? "" : env.getOrDefault("LLM_PROVIDER", "").trim();
+        String baseUrl = env == null ? "" : env.getOrDefault("LLM_BASE_URL", "").trim();
+        String apiKey = env == null ? "" : env.getOrDefault("LLM_API_KEY", "").trim();
+        String accessToken = env == null ? "" : env.getOrDefault("LLM_ACCESS_TOKEN", "").trim();
+        String model = env == null ? "" : env.getOrDefault("LLM_MODEL", "").trim();
+        if (!"cursor".equalsIgnoreCase(provider) && !baseUrl.isBlank() && (!apiKey.isBlank() || !accessToken.isBlank())) {
+            String chosenModel = model.isBlank() ? "gpt-4o-mini" : model;
+            String useKey = !apiKey.isBlank() ? apiKey : "";
+            String useToken = useKey.isBlank() ? accessToken : "";
+            return new LangChain4jLlmClient(baseUrl, chosenModel, useKey, useToken, Duration.ofSeconds(60));
+        }
+        String chosenModel = model.isBlank() ? "grok-4.7-high-fast" : model;
+        return new CursorCliLlmClient(chosenModel, Duration.ofSeconds(60));
+    }
+
     static LlmClient cursorClient(int[] calls, List<String> outputs, String[] failure) {
-        LlmClient raw = new CursorCliLlmClient(modelName(), Duration.ofSeconds(60));
+        LlmClient raw = selectRawClient(System.getenv());
         return (system, input) -> {
             rejectAnswerLeak(system, input);
             calls[0]++;
@@ -108,7 +125,9 @@ final class EvaluationSupport {
         String text = error.toLowerCase();
         return text.contains("cursor") || text.contains("llm is not configured") || text.contains("timed out")
                 || text.contains("quota") || text.contains("login") || text.contains("unauthorized")
-                || text.contains("authentication") || text.contains("cli");
+                || text.contains("authentication") || text.contains("cli")
+                || text.contains("401") || text.contains("403") || text.contains("429")
+                || text.contains("rate limit") || text.contains("connect") || text.contains("api key");
     }
 
     static boolean normal(String kind) {

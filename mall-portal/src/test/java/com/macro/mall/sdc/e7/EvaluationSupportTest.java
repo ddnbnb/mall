@@ -10,6 +10,7 @@ import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertInstanceOf;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 /** 各 E7 示例共用的评测判定：放行阈值、未评分行、退出码与报告。不涉及具体业务语义。 */
@@ -32,6 +33,18 @@ class EvaluationSupportTest {
         assertEquals("INCOMPLETE", EvaluationSupport.verdict(20, 20, 11, 11, true, false));
         assertEquals("NO_RELEASE", EvaluationSupport.verdict(20, 20, 12, 11, true, false));
         assertEquals("DEGRADE", EvaluationSupport.verdict(20, 17, 12, 12, true, false));
+        assertInstanceOf(com.macro.mall.portal.llm.LangChain4jLlmClient.class,
+                EvaluationSupport.selectRawClient(java.util.Map.of(
+                        "LLM_BASE_URL", "https://api.example.com/v1",
+                        "LLM_API_KEY", "sk-test-123",
+                        "LLM_MODEL", "gpt-4o-mini")));
+        assertInstanceOf(com.macro.mall.portal.llm.CursorCliLlmClient.class,
+                EvaluationSupport.selectRawClient(java.util.Map.of(
+                        "LLM_PROVIDER", "cursor",
+                        "LLM_BASE_URL", "https://api.example.com/v1",
+                        "LLM_API_KEY", "sk-test-123")));
+        assertInstanceOf(com.macro.mall.portal.llm.CursorCliLlmClient.class,
+                EvaluationSupport.selectRawClient(java.util.Map.of()));
     }
 
     @Test
