@@ -13,6 +13,7 @@ import com.macro.mall.portal.dao.PortalOrderDao;
 import com.macro.mall.portal.dao.PortalOrderItemDao;
 import com.macro.mall.portal.dao.SmsCouponHistoryDao;
 import com.macro.mall.portal.domain.*;
+import com.macro.mall.portal.orderquery.OrderQueryCriteria;
 import com.macro.mall.portal.service.*;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
@@ -390,6 +391,23 @@ public class OmsPortalOrderServiceImpl implements OmsPortalOrderService {
         }
         resultPage.setList(orderDetailList);
         return resultPage;
+    }
+
+    @Override
+    public List<OmsOrder> list(OrderQueryCriteria criteria, Integer pageNum, Integer pageSize) {
+        UmsMember member = memberService.getCurrentMember();
+        PageHelper.startPage(pageNum, pageSize);
+        OmsOrderExample example = new OmsOrderExample();
+        OmsOrderExample.Criteria c = example.createCriteria();
+        c.andDeleteStatusEqualTo(0).andMemberIdEqualTo(member.getId());
+        if (criteria.status() != null) {
+            c.andStatusEqualTo(criteria.status());
+        }
+        if (criteria.amountLt() != null) {
+            c.andTotalAmountLessThan(criteria.amountLt());
+        }
+        example.setOrderByClause("create_time desc");
+        return orderMapper.selectByExample(example);
     }
 
     @Override

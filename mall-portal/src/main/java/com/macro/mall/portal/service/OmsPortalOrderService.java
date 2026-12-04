@@ -5,6 +5,7 @@ import com.macro.mall.model.OmsOrder;
 import com.macro.mall.portal.domain.ConfirmOrderResult;
 import com.macro.mall.portal.domain.OmsOrderDetail;
 import com.macro.mall.portal.domain.OrderParam;
+import com.macro.mall.portal.orderquery.OrderQueryCriteria;
 import org.springframework.transaction.annotation.Transactional;
 
 import java.util.List;
@@ -58,6 +59,11 @@ public interface OmsPortalOrderService {
      * 分页获取用户订单
      */
     CommonPage<OmsOrderDetail> list(Integer status, Integer pageNum, Integer pageSize);
+
+    /**
+     * 按受控只读条件分页查询当前会员订单：权限锁定当前登录会员，状态与金额在 SQL 内过滤。
+     */
+    List<OmsOrder> list(OrderQueryCriteria criteria, Integer pageNum, Integer pageSize);
 
     /**
      * 根据订单ID获取订单详情
