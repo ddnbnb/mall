@@ -1,22 +1,22 @@
 ç¤ºä¾‹ï¼šE7-01-20244350127  æ¨¡å—ï¼šmall-portal  åŸºçº¿ï¼šexp/E7  æµ‹è¯•ï¼šOrderQueryTest,OrderQueryEvaluationTest,OrderQueryOrdinaryCoverageTest
 æ”¹å‰ exp/E7ï¼šabsentï¼ˆé¢„æœŸ absentï¼‰  [INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0
-[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.TuvKydIPOJ/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryDemo.java:[4,1] ³ÌĞò°ücom.macro.mall.portal.orderquery²»´æÔÚ
-[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.TuvKydIPOJ/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryEvaluation.java:[36,46] ÕÒ²»µ½·ûºÅ
-[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.TuvKydIPOJ/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryEvaluation.java:[52,47] ÕÒ²»µ½·ûºÅ
-[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.TuvKydIPOJ/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryEvaluation.java:[7,1] ³ÌĞò°ücom.macro.mall.portal.orderquery²»´æÔÚ
-[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.TuvKydIPOJ/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryEvaluationTest.java:[3,1] ³ÌĞò°ücom.macro.mall.portal.orderquery²»´æÔÚ
-[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.TuvKydIPOJ/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryOrdinaryCoverageTest.java:[22,19] ÕÒ²»µ½·ûºÅ
-[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.TuvKydIPOJ/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryOrdinaryCoverageTest.java:[29,13] ÕÒ²»µ½·ûºÅ
-[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.TuvKydIPOJ/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryOrdinaryCoverageTest.java:[3,1] ³ÌĞò°ücom.macro.mall.portal.orderquery²»´æÔÚ
-[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.TuvKydIPOJ/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryTest.java:[7,1] ³ÌĞò°ücom.macro.mall.portal.orderquery²»´æÔÚ
-[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.TuvKydIPOJ/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryDemo.java:[4,1] ³ÌĞò°ücom.macro.mall.portal.orderquery²»´æÔÚ
-[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.TuvKydIPOJ/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryEvaluation.java:[36,46] ÕÒ²»µ½·ûºÅ
-[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.TuvKydIPOJ/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryEvaluation.java:[52,47] ÕÒ²»µ½·ûºÅ
-[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.TuvKydIPOJ/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryEvaluation.java:[7,1] ³ÌĞò°ücom.macro.mall.portal.orderquery²»´æÔÚ
-[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.TuvKydIPOJ/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryEvaluationTest.java:[3,1] ³ÌĞò°ücom.macro.mall.portal.orderquery²»´æÔÚ
-[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.TuvKydIPOJ/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryOrdinaryCoverageTest.java:[22,19] ÕÒ²»µ½·ûºÅ
-[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.TuvKydIPOJ/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryOrdinaryCoverageTest.java:[29,13] ÕÒ²»µ½·ûºÅ
-[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.TuvKydIPOJ/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryOrdinaryCoverageTest.java:[3,1] ³ÌĞò°ücom.macro.mall.portal.orderquery²»´æÔÚ
-[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.TuvKydIPOJ/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryTest.java:[7,1] ³ÌĞò°ücom.macro.mall.portal.orderquery²»´æÔÚ
+[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.wMpdbkkh9x/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryDemo.java:[4,1] ç¨‹åºåŒ…com.macro.mall.portal.orderqueryä¸å­˜åœ¨
+[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.wMpdbkkh9x/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryEvaluation.java:[36,46] æ‰¾ä¸åˆ°ç¬¦å·
+[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.wMpdbkkh9x/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryEvaluation.java:[52,47] æ‰¾ä¸åˆ°ç¬¦å·
+[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.wMpdbkkh9x/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryEvaluation.java:[7,1] ç¨‹åºåŒ…com.macro.mall.portal.orderqueryä¸å­˜åœ¨
+[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.wMpdbkkh9x/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryEvaluationTest.java:[3,1] ç¨‹åºåŒ…com.macro.mall.portal.orderqueryä¸å­˜åœ¨
+[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.wMpdbkkh9x/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryOrdinaryCoverageTest.java:[22,19] æ‰¾ä¸åˆ°ç¬¦å·
+[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.wMpdbkkh9x/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryOrdinaryCoverageTest.java:[29,13] æ‰¾ä¸åˆ°ç¬¦å·
+[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.wMpdbkkh9x/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryOrdinaryCoverageTest.java:[3,1] ç¨‹åºåŒ…com.macro.mall.portal.orderqueryä¸å­˜åœ¨
+[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.wMpdbkkh9x/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryTest.java:[7,1] ç¨‹åºåŒ…com.macro.mall.portal.orderqueryä¸å­˜åœ¨
+[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.wMpdbkkh9x/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryDemo.java:[4,1] ç¨‹åºåŒ…com.macro.mall.portal.orderqueryä¸å­˜åœ¨
+[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.wMpdbkkh9x/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryEvaluation.java:[36,46] æ‰¾ä¸åˆ°ç¬¦å·
+[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.wMpdbkkh9x/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryEvaluation.java:[52,47] æ‰¾ä¸åˆ°ç¬¦å·
+[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.wMpdbkkh9x/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryEvaluation.java:[7,1] ç¨‹åºåŒ…com.macro.mall.portal.orderqueryä¸å­˜åœ¨
+[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.wMpdbkkh9x/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryEvaluationTest.java:[3,1] ç¨‹åºåŒ…com.macro.mall.portal.orderqueryä¸å­˜åœ¨
+[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.wMpdbkkh9x/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryOrdinaryCoverageTest.java:[22,19] æ‰¾ä¸åˆ°ç¬¦å·
+[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.wMpdbkkh9x/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryOrdinaryCoverageTest.java:[29,13] æ‰¾ä¸åˆ°ç¬¦å·
+[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.wMpdbkkh9x/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryOrdinaryCoverageTest.java:[3,1] ç¨‹åºåŒ…com.macro.mall.portal.orderqueryä¸å­˜åœ¨
+[ERROR] /C:/Users/dd/AppData/Local/Temp/tmp.wMpdbkkh9x/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/OrderQueryTest.java:[7,1] ç¨‹åºåŒ…com.macro.mall.portal.orderqueryä¸å­˜åœ¨
 æ”¹å 6dbfc35eï¼špassï¼ˆé¢„æœŸ passï¼‰  [INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0
 ç»“è®ºï¼šç¬¦åˆ
